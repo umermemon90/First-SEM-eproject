@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SummitX</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="/ASITS/CSS/index.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top visible ">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">
+        <img src="/ASITS/IMAGES/Mountaineering,logo.png" alt="Logo" width="70" height="60" class="me-2"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav ms-auto">
+          <!-- home -->
+          <li class="nav-item">
+            <a class="nav-link " href="/index.html"><i class="bi bi-house-door"></i> Home</a>
+          </li>
+          <!-- About -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="about.html" id="aboutDropdown">
+              <i class="bi bi-info-circle"></i> About</a>
+            <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+              <li><a class="dropdown-item" href="#styles"><i class="bi bi-brush"></i> Styles</a></li>
+              <li><a class="dropdown-item" href="#Techniques"><i class="bi bi-tools"></i> Techniques</a>
+              </li>
+              <li><a class="dropdown-item" href="#Sheltering"><i class="bi bi-house"></i> Sheltering</a>
+              </li>
+              <li><a class="dropdown-item" href="#Hazards"><i class="bi bi-exclamation-triangle"></i> Hazards</a>
+              </li>
+            </ul>
+          </li>
+          <!-- Community -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="/comunity.html" id="communityDropdown">
+              <i class="bi bi-people"></i> Community</a>
+            <ul class="dropdown-menu" aria-labelledby="communityDropdown">
+              <li><a class="dropdown-item" href="#records"><i class="bi bi-trophy"></i> Records</a></li>
+              <li><a class="dropdown-item" href="#stories"><i class="bi bi-chat-dots"></i>Stories</a></li>
+            </ul>
+          </li>
+          <!-- Resources -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="/resourses.html" id="resourcesDropdown">
+              <i class="bi bi-box"></i> Resources
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="resourcesDropdown">
+              <li><a class="dropdown-item" href="#Guidelines"><i class="bi bi-journal-text"></i> Guidelines</a></li>
+              <li><a class="dropdown-item" href="#updates"><i class="bi bi-lightbulb"></i> Updates</a></li>
+            </ul>
+          </li>
+          <!-- Gallery -->
+          <li class="nav-item">
+            <a class="nav-link" href="galerry.html"><i class="bi bi-images"></i> Gallery</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero section ka silder -->
+  <section>
+    <div class="container-fluid p-0">
+      <div class="hero-slider">
+        <!-- Slide 1 -->
+        <div class="hero-slide active" style="background-image: url('/ASITS/IMAGES/Everest.webp');">
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <h1>Mount Everest</h1>
+            <p>The Roof of the World – 8,849m</p>
+            <a href="/everst.html" class="btn-custom">Explore</a>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="hero-slide" style="background-image: url('/ASITS/IMAGES/secselider.jpg');">
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <h1>K2</h1>
+            <p>The Savage Mountain – 8,611m</p>
+            <a href="/k2histroy.html" class="btn-custom">Explore</a>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="hero-slide" style="background-image: url('/ASITS/IMAGES/thirdselider.jpg');">
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <h1>Kangchenjunga</h1>
+            <p>The Five Treasures of Snow – 8,586m</p>
+            <a href="/Kangchenjunga.html" class="btn-custom">Explore</a>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="hero-slide" style="background-image: url('/ASITS/IMAGES/fourthsilde.jpg');">
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <h1>Lhotse</h1>
+            <p>Neighbor of Everest – 8,516m</p>
+            <a href="/lhotse.html" class="btn-custom">Explore</a>
+          </div>
+        </div>
+
+        <!-- Buttons -->
+        <button class="slider-btn prev">&#10094;</button>
+        <button class="slider-btn next">&#10095;</button>
+      </div>
+    </div>
+  </section>
+  <!-- hero ka second section -->
+  <section class="hiker-section position-relative sec1">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- short history  -->
+        <div class="col-lg-6 mb-4 mb-lg-0 position-relative" data-aos="fade-right">
+          <span class="big-number">01</span>
+          <h2 data-aos="fade-up" data-aos-delay="200">What level of hiker are you?</h2>
+          <p data-aos="fade-up" data-aos-delay="300">
+            Determining what level of hiker you are can be an important tool when planning your future hikes.
+            Having a clear understanding of your hiking ability not only helps you choose trails that match your skills,
+            but also ensures safety and enjoyment on the trail.
+            This hiking level guide is designed to give you a better sense of how to evaluate yourself and plan your
+            adventures wisely.
+          </p>
+          <a href="#" data-aos="zoom-in" data-aos-delay="400" data-bs-toggle="collapse" data-bs-target="#home1">Read
+            more →</a>
+        </div>
+
+        <!-- picture bhi he  -->
+        <div class="col-lg-6 hiker-img" data-aos="fade-left">
+          <img src="/ASITS/IMAGES/homeheropic1.webp" alt="home">
+        </div>
+        <!-- short histry  drowp down -->
+        <div id="home1" class="collapse mt-2">
+          <div class="card card-body">
+            For centuries, mountains have called explorers and dreamers alike. What began as simple travel across rugged
+            paths has grown into a journey of adventure and self-discovery. Hiking the mountains is not just about
+            reaching the top—it’s about testing your limits, breathing in the wild air, and feeling the power of nature
+            with every step.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- hero ka third section -->
+  <section class="hiker-section position-relative sec2">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- picture bhi he  -->
+        <div class="col-lg-6 hiker-img" data-aos="fade-right">
+          <img src="/ASITS/IMAGES/homeheropic2.webp" alt="home">
+        </div>
+        <!-- short history  -->
+        <div class="col-lg-6 mb-4 mb-lg-0 position-relative" data-aos="fade-right">
+          <span class="big-number" data-aos="fade-up">02</span>
+          <h2 data-aos="fade-up" data-aos-delay="200">Picking the right hiking gear!</h2>
+          <p data-aos="fade-up" data-aos-delay="300">
+            The nice thing about beginning hiking is that you don’t really need any special gear, you can probably get
+            away with things you already have.Let’s start with clothing. A typical mistake hiking beginners make is
+            wearing jeans and regular clothes,which will get heavy and chafe wif they get sweaty or wet.
+          </p>
+          <a href="#" data-aos="zoom-in" data-aos-delay="400" data-bs-toggle="collapse" data-bs-target="#home2">Read
+            more →</a>
+        </div>
+
+        <!-- short histry  drowp down -->
+        <div id="home2" class="collapse mt-2">
+          <div class="card card-bodyy">
+            The mountains demand preparation. Choosing the right hiking gear can make the difference between a safe,
+            enjoyable journey and a difficult struggle. From sturdy boots to weather-ready clothing, every item you
+            carry helps you face the challenges of the trail and keeps your focus on the beauty of the climb.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- hero ka fourth section -->
+  <section class="hiker-section position-relative sec3">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- short history  -->
+        <div class="col-lg-6 mb-4 mb-lg-0 position-relative" data-aos="fade-right">
+          <span class="big-number">03</span>
+          <h2 data-aos="fade-up" data-aos-delay="200">Understanding your map & timing</h2>
+          <p data-aos="fade-up" data-aos-delay="300">
+            To start, print out the hiking guide and map. If it’s raining, throw them in a Zip-Lock bag. Read over the
+            guide, study the map, and have a good idea of what to expect. I like to know what my next landmark is as I
+            hike. For example, I’ll read the guide and know that say, in a mile, I make a right turn at the junction..
+          </p>
+          <a href="#" data-aos="zoom-in" data-aos-delay="400" data-bs-toggle="collapse" data-bs-target="#home3">Read
+            more →</a>
+        </div>
+
+        <!-- picture bhi he  -->
+        <div class="col-lg-6 hiker-img" data-aos="fade-left">
+          <img src="/ASITS/IMAGES/homeheropic3.jpg" alt="home">
+        </div>
+        <!-- short histry  drowp down -->
+        <div id="home3" class="collapse mt-2">
+          <div class="card card-body">
+            Mountains test not just your strength but your awareness. A map shows the path, but timing decides the
+            journey. Understanding distance, daylight, and terrain helps you move with confidence and avoid the dangers
+            of rushing or getting lost. Smart planning turns a hard climb into a rewarding adventure.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- hero ka foutth section -->
+  <section class="hiker-section position-relative sec4">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- picture bhi he  -->
+        <div class="col-lg-6 hiker-img" data-aos="fade-right">
+          <img src="/ASITS/IMAGES/homepic4.jpg" alt="home">
+        </div>
+        <!-- short history  -->
+        <div class="col-lg-6 mb-4 mb-lg-0 position-relative" data-aos="fade-right">
+          <span class="big-number" data-aos="fade-up">04</span>
+          <h2 data-aos="fade-up" data-aos-delay="200">Sheltering from Mountain Hazards!</h2>
+          <p data-aos="fade-up" data-aos-delay="300">
+            Mountains are beautiful but unpredictable. Sudden weather changes, rockfalls, or avalanches can turn a
+            peaceful hike into a dangerous situation. Knowing where and how to take shelter is one of the most important
+            survival skills for every trekker.</p>
+          <a href="#" data-aos="zoom-in" data-aos-delay="400" data-bs-toggle="collapse" data-bs-target="#home4">Read
+            more →</a>
+        </div>
+
+        <!-- short histry  drowp down -->
+        <div id="home4" class="collapse mt-2">
+          <div class="card card-bodyy">
+            When storms roll in or the terrain becomes risky, safe shelter can save lives. Natural rock overhangs,
+            constructed huts, or even emergency tents protect you from strong winds, lightning, and falling debris.
+            Always plan ahead: know the locations of huts or safe zones, and never ignore early signs of changing
+            weather.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- hero ka fifth section -->
+  <section class="hiker-section position-relative sec5">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- short history  -->
+        <div class="col-lg-6 mb-4 mb-lg-0 position-relative" data-aos="fade-right">
+          <span class="big-number">05</span>
+          <h2 data-aos="fade-up" data-aos-delay="200">Understanding Mountain Avalanche Risks!</h2>
+          <p data-aos="fade-up" data-aos-delay="300">
+            Snowy mountains are breathtaking, but avalanches remain one of the most serious risks for adventurers.
+            Beneath the beauty of fresh snow, unstable layers can suddenly shift and release powerful slides down the
+            slopes.
+          </p>
+          <a href="#" data-aos="zoom-in" data-aos-delay="400" data-bs-toggle="collapse" data-bs-target="#home6">Read
+            more →</a>
+        </div>
+
+        <!-- picture bhi he  -->
+        <div class="col-lg-6 hiker-img" data-aos="fade-left">
+          <img src="/ASITS/IMAGES/homepic5.jpeg" alt="home">
+        </div>
+        <!-- short histry  drowp down -->
+        <div id="home6" class="collapse mt-2">
+          <div class="card card-body">
+            Avalanches often happen after fresh snowfall or rapid temperature changes. Carrying an avalanche beacon,
+            probe,
+            and shovel can make the difference between life and death. Most importantly, avoid risky slopes and always
+            check avalanche forecasts before heading out.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer ka section -->
+  <footer class="footer text-light pt-5 pb-4" data-aos="fade-right" data-aos-delay="200">
+    <div class="container text-center" data-aos="fade-right" data-aos-delay="200">
+
+      <div class="row">
+        <!-- Left side ke links -->
+        <div class="col-md-3 mb-5 " data-aos="fade-right" data-aos-delay="200">
+          <h5 class="fw-bold mb-3" data-aos="fade-up">Explore</h5>
+          <ul class="list-unstyled ">
+            <li><a class="a" href="#">Mountain Trails</a></li>
+            <li><a class="a" href="#">Climbing Guides</a></li>
+            <li><a class="a" href="#">Gear Reviews</a></li>
+            <li><a class="a" href="#">Travel Stories</a></li>
+          </ul>
+        </div>
+
+        <!--logo and Content -->
+
+        <div class="col-md-6 mb-4">
+          <!-- Logo  -->
+          <div class="d-flex justify-content-center align-items-center mb-3" data-aos="fade-in" data-aos-delay="400">
+            <img src="ASITS/IMAGES/Mountaineering,logo.png" alt="SummitX Logo" class="me-2"
+              style="width:45px; height:45px;">
+            <h2 class="mb-0 fw-bold">MOUNTAINEERING</h2>
+
+          </div>
+
+          <!-- short text -->
+          <p class="text-secondary mb-2" data-aos="fade-up" data-aos-delay="500">Conquer the peaks, embrace the journey
+          </p>
+          <p class="small text-light mb-4" data-aos="fade-up" data-aos-delay="550">Your trusted companion for hiking
+            tips, safety guides, and mountain
+            adventures.</p>
+
+          <!-- Icons -->
+          <div class="mb-4" data-aos="flip-left" data-aos-delay="300">
+            <a href="#" class="footer-icon twitter" data-aos-delay="100"><i class="bi bi-twitter"></i></a>
+            <a href="#" class="footer-icon instagram" data-aos-delay="200"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="footer-icon facebook" data-aos-delay="300"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="footer-icon linkedin" data-aos-delay="400"><i class="bi bi-linkedin"></i></a>
+          </div>
+
+          <!-- Contact Button -->
+          <div class="mb-4" data-aos="fade-up" data-aos-delay="300">
+            <a href="contact.html" class="btn btn-outline-light px-4 rounded-pill fw-semibold">Contact Us</a>
+          </div>
+        </div>
+
+        <!-- right site ke Links -->
+        <div class="col-md-3 mb-4" data-aos="fade-left" data-aos-delay="300">
+          <h5 class="fw-bold mb-3" data-aos="fade-up">Resources</h5>
+          <ul class="list-unstyled text-justify">
+            <li><a class="a" href="#">Safety Tips</a></li>
+            <li><a class="a" href="#">Weather Updates</a></li>
+            <li><a class="a" href="#">Hiking Communities</a></li>
+            <li><a class="a" href="#">Photo Gallery</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="border-top pt-3">
+        <p class="mb-0 small text-secondary">&copy; 2025 SummitX. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+
+
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="ASITS/JS/script.js"></script>
+  <script src="ASITS/JS/home.js"></script>
+  <script src="ASITS/JS/drowpdown.js"></script>
+
+
+</body>
+
+</html>

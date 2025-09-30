@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Acme&family=Mochiy+Pop+P+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nabla&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Warnes&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Acme&family=Mochiy+Pop+P+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nabla&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Warnes&display=swap');
+
+/* falto ka margin na lage  */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins, sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Contact Section */
+.contact-section {
+    background: linear-gradient(115deg, #0d1b2a, #1b263b, #415a77);
+    min-height: 100vh;
+    color: #e0e1dd;
+}
+
+.contact-title {
+    font-size: 2.4rem;
+    font-family: "Mochiy Pop P One", sans-serif;
+    font-weight: 700;
+    color: #e0e1dd;
+}
+
+/* Form */
+.contact-form {
+    background: #e0e1dd;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 8px 1rem rgba(0, 0, 0, 0.3);
+    text-align: left;
+    width: 100%;
+    max-width: 80vw;
+    margin: 0 auto;
+}
+
+/* Labels */
+.contact-form label {
+    color: #0d1b2a;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    display: inline-block;
+}
+
+/* Inputs */
+.contact-form .form-control {
+    border: 2px solid #415a77;
+    border-radius: 0.6rem;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.contact-form .form-control:focus {
+    border-color: #1b263b;
+    box-shadow: 0 0 8px rgba(65, 90, 119, 0.5);
+    outline: none;
+}
+
+/* Textarea */
+.contact-form textarea {
+    resize: none;
+    min-height: 140px;
+}
+
+/* Back Button */
+.btn-back {
+    background: transparent;
+    border: 2px solid #0d1b2a;
+    color: #0d1b2a;
+    padding: 0.6rem 1.2rem;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-back:hover {
+    background: #0d1b2a;
+    color: #e0e1dd;
+}
+
+/* Submit Button */
+.btn-submit {
+    background: linear-gradient(135deg, #1b263b, #415a77);
+    border: none;
+    color: #e0e1dd;
+    padding: 0.6rem 1.4rem;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-submit:hover {
+    background: linear-gradient(135deg, #415a77, #1b263b);
+    transform: scale(1.05);
+}
